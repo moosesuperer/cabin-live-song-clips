@@ -1,10 +1,10 @@
-# 第三式 · AI 自动直播切片剪辑 Skill
+# AI 自动直播切片剪辑 · 大冰的小屋
 
 **#大冰的小屋　｜　成都分舵　｜　live-song-clips**
 
 ![成都分舵直播切片作品封面和小屋弹唱现场](site/cover.jpg)
 
-[打开粉色动效作品页](https://moosesuperer.github.io/cabin-live-song-clips/) · [下载完整 Skill ZIP](live-song-clips.zip) · [阅读原版 Skill](live-song-clips/SKILL.md)
+[打开粉色动效作品页](https://moosesuperer.github.io/cabin-live-song-clips/) · [下载「AI 自动直播切片剪辑 · 大冰的小屋」技能包](https://github.com/moosesuperer/cabin-live-song-clips/raw/refs/heads/main/AI自动直播切片剪辑（大冰的小屋）.zip) · [阅读原版 Skill](live-song-clips/SKILL.md)
 
 ## 一场弹唱，哪几十秒值得留下？
 
